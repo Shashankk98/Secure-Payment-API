@@ -1,0 +1,1 @@
+{"statusCode": 200, "headers": {"Content-Type": "application/json"}, "body": "{\"verified\": true, \"payment\": {\"amount\": 5000, \"from\": \"shashank\", \"to\": \"rajesh\", \"currency\": \"INR\"}, \"status\": \"APPROVED\"}"}

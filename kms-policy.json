@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "kms:Sign",
+        "kms:Verify",
+        "kms:GetPublicKey"
+      ],
+      "Resource": "arn:aws:kms:ap-south-1:529589762732:key/c2d930c5-995d-415b-8668-3f017f92fa6b"
+    }
+  ]
+}

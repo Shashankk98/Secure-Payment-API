@@ -1,0 +1,4 @@
+*.zip
+output.json
+verify-output.json
+.DS_Store
